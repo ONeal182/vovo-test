@@ -13,8 +13,7 @@ readonly class ProductFilters
         private ?int $categoryId,
         private ?bool $inStock,
         private ?float $ratingFrom,
-    ) {
-    }
+    ) {}
 
     public static function fromArray(array $data): self
     {
